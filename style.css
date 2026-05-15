@@ -1,0 +1,9 @@
+.square {
+    border: solid 1px gray;
+    /* background-color: gray; */
+    width: 50px;
+    height: 50px;
+}
+.row {
+    display:flex;
+}

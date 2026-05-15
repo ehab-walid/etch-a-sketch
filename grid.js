@@ -1,3 +1,10 @@
+function getRandomRGB() {
+  const r = Math.floor(Math.random() * 256);
+  const g = Math.floor(Math.random() * 256);
+  const b = Math.floor(Math.random() * 256);
+  return `rgb(${r}, ${g}, ${b})`;
+}
+
 const container = document.querySelector(".container");
 
 // container.style.display = "flex";
@@ -15,8 +22,13 @@ function createGrid(grid) {
   }
   const squares = document.querySelectorAll(".square");
   squares.forEach((square) => {
-    square.addEventListener("mouseenter", () => {
-      square.classList.add("hovered");
+    square.style.opacity = "0";
+    square.style.backgroundColor = "black";
+    square.addEventListener("mouseover", () => {
+      let currentOpacity = parseFloat(window.getComputedStyle(square).opacity);
+      if (currentOpacity < 1) {
+        square.style.opacity = (currentOpacity + 0.1).toString();
+      }
     });
   });
 }

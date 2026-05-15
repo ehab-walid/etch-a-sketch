@@ -1,9 +1,31 @@
 .square {
     border: solid 1px gray;
     /* background-color: gray; */
-    width: 50px;
-    height: 50px;
+    /* width: 5px;
+    height: 5px; */
+    flex:1;
 }
 .row {
     display:flex;
+    flex:1;
+}
+
+.hovered {
+    background-color: blue;
+}
+
+.container {
+    width: 960px;
+    height: 960px;
+    display:flex;
+    /* flex-wrap: wrap; */
+    flex-direction: column;
+}
+
+body {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
 }
